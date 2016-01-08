@@ -135,4 +135,8 @@ scheduler :
  - sorts the queue with this value
  
 
+## option
 
+Adapted video fronted :
+
+ - send transcode order to **Re**quest queue with a priorities or time for each quality. 
